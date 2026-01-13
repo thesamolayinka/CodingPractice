@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    width: auto;
+    height: 100vh;
+    background-color: maroon;
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+.box1{
+    height: 15vh;
+    width: 5%;
+    background-color: red;
+   
+}
+.box2{
+    height: 15vh;
+    width: 5%;
+    background-color: purple;
+   
+}
+.box3{
+    height: 15vh;
+    width: 5%;
+    background-color: yellowgreen;
+    
+}
+.box4{
+    height: 15vh;
+    width: 5%;
+    background-color:blue ;
+    
+}

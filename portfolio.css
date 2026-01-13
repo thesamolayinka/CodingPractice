@@ -1,0 +1,171 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-width: 80%;
+    min-height: 100vh;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+ .Portfolio{
+    height: 75vh;
+    width: 70%;
+    background-color: rgb(39, 39, 160);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: flex;
+    padding: 20px 20px 0px 20px;
+    gap: 20px;
+ }
+ .First_Portfolio{
+    flex: 3;
+    background-color: whitesmoke;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    display: flex;
+    flex-direction: column;
+    /* padding: 10px 10px 0px 10px; */
+ }
+ .nav{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 3px 20px 0px 0px;
+ }
+ .nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: right;
+    align-items: center;
+ }
+ .nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: medium;
+    font-weight: 200;
+    font-family: sans-serif;
+ }
+ .Name_Image{
+    display: flex;
+    flex: 3;
+    padding: 30px 40px 10px 40px;
+    gap: 10px;
+ }
+ .Name{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: left;
+    align-items: flex-start;
+    padding: 0px 20px 10px 20px;
+ }
+ .Name h2{
+    font-family: sans-serif;
+    font-size: large;
+    font-weight: bold;
+ }
+ .Name p{
+    font-family: sans-serif;
+    font-size: small;
+    font-weight: 200;
+ }
+ .Name button{
+    border: none;
+    width: 150px;
+    height: 30px;
+    background-color: rgb(39, 39, 160);
+    color: whitesmoke;
+    font-weight: bold;
+    font-family: sans-serif;
+ }
+ .Image img{
+    height: 120px;
+    width: 120px;
+    border-radius: 100px;
+ }
+ .Recent{
+    flex: 3;
+    background-color: rgb(118, 212, 243);
+    padding: 10px 50px 0px 63px;
+ }
+ .recent{
+    display: flex;
+    justify-content: space-between;
+ }
+ .recent span{
+    font-family: sans-serif;
+    font-size: small;
+    font-weight: 300;
+ }
+ .recent a{
+    text-decoration: none;
+    color: rgb(39, 39, 160);
+    font-family: sans-serif;
+    font-size: small;
+    font-weight: 300;
+ }
+ .recent_box{
+    display: flex;
+    gap: 30px;
+ }
+ .box1{
+    flex: 2;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+ }
+ .box2{
+    flex: 2;
+    background-color: whitesmoke;
+    border-radius: 20px;
+ }
+ aside{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+ }
+ .Personal_Portfolio{
+    font-family: sans-serif;
+    color: white;
+    font-size: larger;
+    font-weight: bolder;
+    display: flex;
+    flex: 1;
+    line-height: 40px;
+ }
+ .Image_About{
+    flex: 3;
+    background-color: whitesmoke;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    font-family: sans-serif;
+ }
+.Image_About img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+ }
+ .Image_About h2{
+    font-size: medium;
+    font-weight: bolder;
+    color: black;
+    text-align: center;
+ }
+ .Image_About p{
+    font-size: small;
+    font-weight: 500;
+    color: black;
+    text-align: center;
+ }

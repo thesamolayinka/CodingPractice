@@ -1,0 +1,72 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    width: 100vw;
+    background-color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    flex-direction: column;
+
+}
+nav{
+    width: 100vw;
+    height: 15vh;
+    background-color: aliceblue;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+}
+nav h1{
+    font-size: x-large;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+nav ul li{
+    font-size: medium;
+}
+nav button{
+    height: 30px;
+    width: 70px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(24, 199, 199);
+    color: white;
+    font-weight: 700;
+    
+}
+.section1{
+    width: 100vw;
+    height: 60vh;
+    /* background-color: white; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.section1 div{
+    flex: 1;
+    background-color: aliceblue;
+    height: 100%;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+@media screen and (max-width: 600px){
+    nav ul{
+        display: none;
+    }
+    .section1{
+        flex-direction: column;
+        width: 100vw;
+        height: auto;
+
+    }
+}

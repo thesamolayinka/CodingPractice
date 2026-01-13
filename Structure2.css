@@ -1,0 +1,39 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+    color: aliceblue;
+    padding: 20px;
+    min-height: 150vh;
+    min-width: 100%;
+    gap: 10px;
+    text-align: center;
+}
+header{
+    background-color: blue;
+    flex: 1;
+}
+main{
+    background-color: cornflowerblue;
+    flex: 8;
+    display: flex;
+    
+}
+.main{
+    flex: 5;
+}
+aside{
+    flex: 1;
+    background-color: rgb(255, 255, 255);
+}
+footer{
+    background-color: darkblue;
+    flex: 3;
+}
+

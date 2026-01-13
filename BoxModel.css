@@ -1,0 +1,54 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.Heading1{
+    color:green ;
+    text-align: center;
+}
+.Box1 p{
+    color: red;
+    text-align: center;
+}
+span{
+    color: aqua;
+}
+.heading{
+    background-color: black;
+    color: yellow;
+}
+.Box1{
+height: 30vh;
+width: 25%;
+background-color: yellow;
+padding: 20px 25px;
+margin: 20px 20px;
+}
+
+.Box2{
+height: 30vh;
+width: 25%;
+background-color: green;
+margin: 20px 20px;
+}
+
+.Box3{
+height: 30vh;
+width: 25%;
+background-color: red;
+margin: 20px 20px;
+}
+.Profile1 h3{
+color: blue;
+border: 2px solid blue;
+}
+.Profile2{
+    height: 40vh;
+    width: 20vw;
+    background-color: cornflowerblue;
+    margin: 20px;
+    border-radius: 20px;
+    box-shadow: 10px 10px 15px green;
+}
+

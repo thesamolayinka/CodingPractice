@@ -1,0 +1,80 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+nav{
+    height: 10vh;
+    width: 100%;
+    background-color: rgb(25,88,193);
+    color: whitesmoke;
+    display: flex;
+    padding: 0px 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+nav h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 100;
+    font-size: large;
+    letter-spacing: 3px;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+nav ul li{
+    font-size: medium;
+    font-weight: 700;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav ul li a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+nav ul li a:hover{
+    transition: all 0.3s ease-in-out;
+    color: rgb(36, 110, 238);
+    /* border: 2px solid rgb(154, 21, 21); */
+    cursor: pointer;
+    transition: all 0.4s ease-in-out;
+}
+
+nav button{
+    border: 3px solid rgb(36, 110, 238);
+    background-color: transparent;
+    height: 40px;
+    width: 85px;
+    color: aliceblue;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: medium;
+    cursor: pointer;
+}
+nav button:hover{
+    background-color: rgb(36, 110, 238);
+    transition: all 0.3s ease-in-out;
+    color: whitesmoke;
+} 
+
+#First_Section{
+    height: 90vh;
+    width: 100%;
+    background: url(./Images/Coding.jpg);
+    /* object-fit: contain; */
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#Second_Section{
+    height: 70vh;
+    width: 100%;
+    background: url(./Images/Coding2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}

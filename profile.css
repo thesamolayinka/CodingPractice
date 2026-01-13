@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    min-width: 80%;
+    min-height: 100vh;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.Profile_Card{
+    width: 50%;
+    height: 70vh;
+    background-color: rgb(210, 219, 36);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.Image_Name{
+    flex: 1;
+    color: whitesmoke;
+    font-size: medium;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    text-shadow: black 3px 2px 5px;
+    /* background-color: yellowgreen; */
+}
+.About_Me{
+    background-color: rgb(118, 122, 53);
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.About_Me span{
+    font-size: large;
+    font-weight: bold;
+    color: whitesmoke;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+.About_Me p{
+    font-size: large;
+    font-weight: 500;
+    color: whitesmoke;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left;
+}
+img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}

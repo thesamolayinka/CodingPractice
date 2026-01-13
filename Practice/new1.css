@@ -1,0 +1,113 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Nunito;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+header nav{
+    width: 100vw;
+    height: 15vh;
+    background-color: rgb(245,239,230);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+header nav h1{
+    font-family: Dancing Script;
+    color: rgb(90,117,84);
+    font-size: xx-large;
+    font-weight: bold;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: rgb(90,117,84);
+}
+header nav button{
+    border: none;
+    background-color: rgb(90,117,84);
+    width: 80px;
+    height: 30px;
+    border-radius: 20px;
+    color: white;
+}
+.Container{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(245,239,230);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 30px;
+}
+.Box1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 7px;
+    /* flex: 2; */
+    width: 40vw;
+    height: 60vh;
+    /* background-color: aqua; */
+}
+.Box1 h1{
+    font-size: xx-large;
+    font-weight: 700;
+}
+.Box1 h1 span{
+    color: rgb(90,117,84);
+}
+.Box1 p{
+    font-size: x-large;
+    font-weight: 400;
+}
+.Box1 button{
+    width: 130px;
+    height: 40px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(90,117,84);
+    color: white;
+}
+.Box2{
+    display: flex;
+    flex-direction: column;
+    /* flex: 1; */
+    width: 70vw;
+    height: 100vh;
+    /* background-color: aquamarine; */
+}
+.Box2 img{
+    width: 95%;
+    height: 100%;
+}
+@media screen and (max-width: 600px) {
+    header nav ul{
+        display: none;
+    }
+
+    .Container{
+        background-image: url(./Images/YogaPlace.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    .Box2{
+        display: none;
+    }
+}

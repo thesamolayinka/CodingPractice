@@ -1,0 +1,85 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+nav{
+    background-color: purple;
+    display: flex;
+    flex: 2;
+    padding: 20px;
+    justify-content: right;
+    align-items: center;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+nav ul li a{
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    font-weight: 800;
+}
+nav ul li a:hover{
+    color: rgb(109, 108, 108);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+main{
+    display: flex;
+    background-color: rgb(244, 2, 244);
+    flex-direction: column;
+    padding: 30px;
+    justify-content: center;
+    align-items: center;
+}
+.Login_Form{
+    display: flex;
+    flex-direction: column;
+    flex: 3;
+    gap: 25px;
+    background-color: whitesmoke;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.Login_Form span{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+.Login_Form span a{
+    text-decoration: none;
+    color: blue;
+}
+.Login_Form span p{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+.Login_Form a button{
+    border: none;
+    background-color: rgb(244, 2, 244);
+    width: 80px;
+    height: 30px;
+    border-radius: 20px;
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: medium;
+}
+.Login_Form a button:hover{
+    background-color: rgb(131, 35, 131);
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
